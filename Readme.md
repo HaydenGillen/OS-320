@@ -1,3 +1,6 @@
+# SymLinks
+I added a test for circular links in symlinktestv2.c because that is the problem that I identified and I modified the code in sysfile.c to prevent circular links from spinning forever. for the initial tests provided in symlinktestv2.c I just changed the if to a while for finding the file from the inode, so now while the inode pointer points to a T_SYMLINK it will go one level deeper, until the loop exits on a non T_SYMLINK that is presumably a file. towards the end of the loop I added a test to see if we are back at the first inode ptr we were provided, if so we have a loop and exit.
+
 # Page Tables
 ## pt 1
 I used the freewalk function to model my function after. it measures the level of recursive depth and does different prints based on it's recursive depth. it implements the same logic of if page is valid, lets print, and if it points to a lower level page we call it again on that lower level page with an incremented depth/level counter. to test I ran xv6 and looked at the result.
