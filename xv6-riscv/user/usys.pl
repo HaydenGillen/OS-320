@@ -47,3 +47,4 @@ entry("getfilenum");
 entry("getpinfo");
 entry("setstride");
 entry("pgaccess");
+entry("symlink");

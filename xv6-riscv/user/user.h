@@ -29,7 +29,8 @@ int getfilenum(int);
 int getpinfo(void* pFromUser);
 int setstride(int strideLength);
 int pgaccess(void* vaddr, int numPages, void* returnBuffer);
-int usyscallgetpid();
+int usyscallgetpid(void);
+int symlink(char *target, char *path);
 
 // ulib.c
 int stat(const char *, struct stat *);

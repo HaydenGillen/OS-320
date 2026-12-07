@@ -111,6 +111,7 @@ int             countOpenFiles(int pid);
 int             getpinfo(struct pstat *pFromUser);
 int             setstride(int strideLength);
 int             pgaccess(uint64 vaddr, int numPages, uint64 returnBuffer);
+int             symlink(char *target, char *path);
 
 // swtch.S
 void            swtch(struct context*, struct context*);

@@ -155,6 +155,8 @@ UPROGS=\
 	$U/_hardwork\
 	$U/_pgaccess\
 	$U/_getpidROM\
+	$U/_symlinktest\
+	$U/_symlinktestv2\
 
 fs.img: mkfs/mkfs README $(UPROGS)
 	mkfs/mkfs fs.img README $(UPROGS)
